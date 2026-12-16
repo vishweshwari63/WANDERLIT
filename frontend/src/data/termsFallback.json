@@ -1,0 +1,295 @@
+{
+  "policyType": "TERMS_AND_CONDITIONS",
+  "version": "1.0.0",
+  "title": "Terms & Conditions",
+  "subtitle": "The rules and responsibilities that make WANDERLIT a trusted reading and publishing community.",
+  "effectiveDate": "2026-12-13",
+  "lastUpdatedDate": "2026-12-13",
+  "sections": [
+    {
+      "number": 1,
+      "id": "introduction-and-acceptance",
+      "title": "Introduction and Acceptance of Terms",
+      "paragraphs": [
+        "Welcome to WANDERLIT. These Terms & Conditions govern your access to and use of the WANDERLIT website, online reading environment, publishing tools, digital downloads, physical book ordering features, and related services.",
+        "By creating an account, clicking to agree during registration or social sign-up, submitting a manuscript, or purchasing or reading content on WANDERLIT, you confirm that you have read, understood, and agreed to be bound by these Terms & Conditions. If you do not agree, you must not register or use the platform."
+      ],
+      "importantClause": "Acceptance of these Terms & Conditions is mandatory prior to creating a WANDERLIT account via email, Google, Microsoft, or Apple authentication."
+    },
+    {
+      "number": 2,
+      "id": "about-wanderlit",
+      "title": "About WANDERLIT",
+      "paragraphs": [
+        "WANDERLIT is a digital reading and independent self-publishing platform enabling readers to discover and read stories in Tamil, English, and additional languages, while empowering independent authors and publishers to upload, review, manage, and distribute their works.",
+        "Depending on availability for each title, WANDERLIT supports online reading in the interactive reader, downloadable PDF editions, and physical print copies fulfilled where offered by the respective author or fulfilment partner."
+      ],
+      "bullets": [
+        "Operating Entity & Registered Address: [TO BE COMPLETED BY LEGAL: Legal Entity Name, Registered Office Address, and CIN/Registration Number]",
+        "Primary Support Contact: support@wanderlit.app",
+        "Legal & Copyright Notices: legal@wanderlit.app"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "user-eligibility",
+      "title": "User Eligibility",
+      "paragraphs": [
+        "To create a WANDERLIT account, enter into a publishing arrangement, or complete paid transactions, you must be at least 18 years of age or the age of legal majority in your jurisdiction, or access the service under the verifiable supervision and consent of a parent or legal guardian.",
+        "Accounts used for publishing or receiving author earnings may only be operated by individuals or legal entities capable of entering into binding contracts under applicable Indian law."
+      ]
+    },
+    {
+      "number": 4,
+      "id": "account-registration-and-security",
+      "title": "Account Registration and Security",
+      "paragraphs": [
+        "You may register using an email address and password or by authenticating with supported third-party identity providers (Google, Microsoft, or Apple). You agree to provide accurate, current, and complete registration information and to keep your profile updated.",
+        "You are responsible for safeguarding your account credentials, maintaining control of linked social accounts, and notifying us promptly at support@wanderlit.app if you suspect unauthorized access. You must not share, sell, or transfer your account to another person."
+      ]
+    },
+    {
+      "number": 5,
+      "id": "reader-responsibilities",
+      "title": "Reader Responsibilities",
+      "paragraphs": [
+        "Readers receive a personal, non-exclusive, non-transferable licence to view and read purchased books, free previews, and authorized reading materials solely for private, non-commercial personal use.",
+        "Readers must respect the intellectual property of authors and publishers and must not bypass technical access controls, redistribute purchased PDFs publicly, scrape book text, or share account sessions to grant unpaid access."
+      ]
+    },
+    {
+      "number": 6,
+      "id": "author-and-publisher-responsibilities",
+      "title": "Author and Publisher Responsibilities",
+      "paragraphs": [
+        "Registered readers may request Author privileges on their existing account without creating a duplicate account. Authors and publishers are solely responsible for the accuracy, originality, legality, and quality of every manuscript, cover image, metadata description, and translation they submit.",
+        "By submitting a work for publication, the author represents and warrants that the work does not infringe any copyright, trademark, privacy right, defamation law, or contractual obligation owed to a third party."
+      ]
+    },
+    {
+      "number": 7,
+      "id": "book-submission-and-approval",
+      "title": "Book Submission and Approval",
+      "paragraphs": [
+        "WANDERLIT may manually review book submissions before making them publicly available or eligible for sale. Review checks may examine formatting, metadata completeness, declared rights, age appropriateness, and compliance with these Terms.",
+        "Submitting a manuscript does not guarantee acceptance or publication. WANDERLIT reserves the right to request revisions, decline a submission, or pause listing approval where legal, editorial, or safety concerns arise."
+      ]
+    },
+    {
+      "number": 8,
+      "id": "copyright",
+      "title": "Copyright and Intellectual Property Rights",
+      "paragraphs": [
+        "WANDERLIT respects intellectual property rights and expects all users to do the same. All platform trademarks, branding, visual designs, source code, and editorial features remain the intellectual property of WANDERLIT or its licensors.",
+        "If you believe content hosted on WANDERLIT infringes your copyright, please submit a written notice to legal@wanderlit.app containing the details below so our team can investigate promptly and, where appropriate, disable access or remove infringing material."
+      ],
+      "bullets": [
+        "Full name, organization (if applicable), and contact email/phone of the rights holder or authorized representative.",
+        "Clear identification of the copyrighted work claimed to have been infringed.",
+        "Exact title, author name, and URL of the allegedly infringing material on WANDERLIT.",
+        "A good-faith statement that the disputed use is not authorized by the copyright owner, its agent, or the law.",
+        "A statement under penalty of law that the information in the notice is accurate and that you are authorized to act on behalf of the rights holder."
+      ],
+      "importantClause": "Repeat infringers may have their publishing privileges revoked and accounts permanently terminated."
+    },
+    {
+      "number": 9,
+      "id": "author-ownership-and-publishing-licence",
+      "title": "Author Ownership and Publishing Licence",
+      "paragraphs": [
+        "Authors retain full copyright ownership of their original manuscripts and literary works published on WANDERLIT. Publishing on WANDERLIT does not transfer copyright ownership to WANDERLIT.",
+        "To enable the platform to operate, the author grants WANDERLIT a worldwide, non-exclusive, revocable (subject to existing buyer access obligations) licence to host, store, index, display previews, stream in the online reader, distribute purchased PDFs, facilitate physical copy fulfilment where elected, and promote the listed work."
+      ],
+      "importantClause": "Authors retain 100% copyright ownership of their original works."
+    },
+    {
+      "number": 10,
+      "id": "book-pricing-and-author-commission",
+      "title": "Book Pricing and Author Commission",
+      "paragraphs": [
+        "Authors may configure retail prices, currency options where supported, promotional pricing, and format availability (Online Reading, PDF Download, Physical Copy) from their author management desk, subject to platform minimum/maximum pricing rules and applicable taxes.",
+        "WANDERLIT deducts a transparent platform commission and applicable payment gateway or fulfilment fees before calculating net author earnings. Exact commercial commission percentages and tax withholding rules are governed by the active Publishing Schedule approved by business and legal teams."
+      ],
+      "bullets": [
+        "Platform Digital Commission Rate: [TO BE CONFIRMED BY BUSINESS & LEGAL: Digital Revenue Share / Commission %]",
+        "Physical Fulfilment & Print Cost Structure: [TO BE CONFIRMED BY BUSINESS & LEGAL: Print & Fulfilment Fee Schedule]",
+        "Minimum & Maximum List Price Bounds: [TO BE CONFIRMED BY BUSINESS & LEGAL: Pricing Floor & Ceiling]"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "payment-processing-and-author-earnings",
+      "title": "Payment Processing and Author Earnings",
+      "paragraphs": [
+        "Payments from readers are processed through authorized third-party payment gateways. Author earnings accrue per completed, non-refunded, and non-disputed transaction and are viewable in the author dashboard.",
+        "Payouts are remitted to the author's verified bank or payout account on the published payout schedule once minimum payout thresholds and mandatory identity/tax checks (including PAN/GST/TDS compliance where required under Indian law) are satisfied."
+      ],
+      "bullets": [
+        "Payout Frequency & Minimum Payout Threshold: [TO BE CONFIRMED BY BUSINESS & LEGAL: Payout Schedule & Minimum Threshold]",
+        "Chargeback & Fraud Adjustment Policy: Reversed or fraudulent buyer transactions may be deducted from pending author balances."
+      ]
+    },
+    {
+      "number": 12,
+      "id": "digital-book-purchases",
+      "title": "Digital Book Purchases",
+      "paragraphs": [
+        "When you purchase a digital edition on WANDERLIT, you acquire a personal digital reading licence rather than ownership of the underlying copyright. Prices displayed at checkout are inclusive or exclusive of applicable GST/taxes as indicated prior to payment confirmation."
+      ]
+    },
+    {
+      "number": 13,
+      "id": "free-book-previews",
+      "title": "Free Book Previews",
+      "paragraphs": [
+        "Where enabled for a title, readers may access a free preview of up to the first 10 pages inside the WANDERLIT online reader prior to purchasing. Free previews are provided solely to help readers evaluate a story before buying and remain protected by copyright."
+      ]
+    },
+    {
+      "number": 14,
+      "id": "online-reading-and-pdf-downloads",
+      "title": "Online Reading and PDF Downloads",
+      "paragraphs": [
+        "Online reading access allows authenticated buyers to read purchased works inside the WANDERLIT reader along with private bookmarks, highlights, and sticky notes.",
+        "Where an author enables downloadable PDF copies for a purchased title, downloads are strictly for the buyer's personal offline reading. WANDERLIT may embed non-intrusive buyer identifiers or enforce reasonable download rate limits to deter unauthorized redistribution."
+      ]
+    },
+    {
+      "number": 15,
+      "id": "physical-book-purchases-and-shipping",
+      "title": "Physical Book Purchases and Shipping",
+      "paragraphs": [
+        "Some titles may be offered as physical printed editions where authors or designated print-on-demand partners enable physical fulfilment. Shipping availability, dispatch handling, courier tracking, and delivery charges are shown during checkout before order placement.",
+        "Unless explicitly stated otherwise at checkout, physical fulfilment responsibilities—including printing quality, packaging, dispatch timelines, and transit support—are allocated according to the applicable fulfilment model disclosed for that order."
+      ],
+      "bullets": [
+        "Estimated Dispatch & Delivery Timelines: [TO BE CONFIRMED BY BUSINESS & LEGAL: Standard Shipping Windows & Fulfilment SLA]",
+        "Damaged-in-Transit Replacement Procedure: Readers should report physical damage with photo evidence to support@wanderlit.app within [TO BE CONFIRMED BY BUSINESS & LEGAL: Claim Window]."
+      ]
+    },
+    {
+      "number": 16,
+      "id": "refunds",
+      "title": "Order Cancellation and Refunds",
+      "paragraphs": [
+        "Because digital book access and PDF downloads become immediately available upon purchase, digital orders are generally non-refundable once accessed or downloaded, except in cases of duplicate billing, verified technical defect preventing access, or mandatory statutory rights.",
+        "Physical book orders may be cancelled prior to dispatch, and eligible returns or replacements are processed under our finalized Refund Policy parameters once approved by business and legal teams."
+      ],
+      "bullets": [
+        "Digital Refund Window & Exceptions: [TO BE CONFIRMED BY BUSINESS & LEGAL: Digital Refund Policy Terms]",
+        "Physical Return & Cancellation Window: [TO BE CONFIRMED BY BUSINESS & LEGAL: Physical Cancellation & Return Window]"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "reviews-ratings-and-community-conduct",
+      "title": "Reviews, Ratings and Community Conduct",
+      "paragraphs": [
+        "Readers who submit reviews, ratings, or community feedback must share honest, respectful commentary based on genuine reading experience. Paid, fabricated, retaliatory, harassing, or spam reviews are strictly prohibited and may be removed without notice."
+      ]
+    },
+    {
+      "number": 18,
+      "id": "prohibited-activities",
+      "title": "Prohibited Activities",
+      "paragraphs": [
+        "You agree not to misuse WANDERLIT or assist others in doing so. Prohibited conduct includes, without limitation:"
+      ],
+      "bullets": [
+        "Uploading plagiarized, pirated, illegal, hate-inciting, non-consensual, or infringing content.",
+        "Circumventing authentication, rate limiting, CSRF protections, or access-control mechanisms.",
+        "Automating scraping, bulk copying, or unauthorized AI training extraction of books or user data.",
+        "Impersonating another reader, author, or WANDERLIT staff member, or creating fraudulent accounts."
+      ]
+    },
+    {
+      "number": 19,
+      "id": "content-moderation-and-book-removal",
+      "title": "Content Moderation and Book Removal",
+      "paragraphs": [
+        "WANDERLIT reserves the right to unpublish, delist, restrict, or remove any book or user contribution that violates these Terms, receives a credible copyright or legal complaint, or poses harm to readers or the platform."
+      ]
+    },
+    {
+      "number": 20,
+      "id": "account-suspension-and-termination",
+      "title": "Account Suspension and Termination",
+      "paragraphs": [
+        "We may suspend or terminate accounts that materially breach these Terms, engage in payment fraud, repeatedly infringe copyrights, or compromise platform security. Users may also request account deletion at any time in accordance with our Privacy Policy."
+      ]
+    },
+    {
+      "number": 21,
+      "id": "existing-buyer-access-and-purchased-content",
+      "title": "Existing Buyer Access and Purchased Content",
+      "paragraphs": [
+        "If an author withdraws a book from future public sale, WANDERLIT aims to preserve ongoing online reading and/or prior purchase access for readers who lawfully purchased that title before removal, subject to applicable purchase terms.",
+        "However, access may be restricted or removed if a title is taken down due to a valid copyright infringement claim, court order, or mandatory legal requirement."
+      ],
+      "importantClause": "Existing buyers retain access to previously purchased books under applicable purchase terms even if an author removes the work from new sales, except where legal takedown is required."
+    },
+    {
+      "number": 22,
+      "id": "third-party-services-and-integrations",
+      "title": "Third-Party Services and Integrations",
+      "paragraphs": [
+        "WANDERLIT integrates with third-party providers including Google Identity Platform, Microsoft Identity Platform, Sign in with Apple, and authorized payment gateways. Your use of third-party services is also governed by their respective terms and privacy policies."
+      ]
+    },
+    {
+      "number": 23,
+      "id": "website-availability-and-technical-interruptions",
+      "title": "Website Availability and Technical Interruptions",
+      "paragraphs": [
+        "We strive to keep WANDERLIT reliable and available, but scheduled maintenance, network disruptions, or third-party outages may occasionally interrupt access. WANDERLIT does not guarantee uninterrupted or error-free operation."
+      ]
+    },
+    {
+      "number": 24,
+      "id": "limitation-of-liability",
+      "title": "Limitation of Liability",
+      "paragraphs": [
+        "To the maximum extent permitted by applicable law, WANDERLIT and its officers, employees, and partners shall not be liable for indirect, incidental, special, consequential, or punitive damages, or loss of profits, revenue, or data arising out of your use of the platform.",
+        "To the extent permitted by law, WANDERLIT's aggregate liability for direct claims shall not exceed the fees paid by or due to you through the platform during the preceding [TO BE CONFIRMED BY LEGAL: Liability Cap Period, e.g., 3 or 12 months]."
+      ]
+    },
+    {
+      "number": 25,
+      "id": "indemnification",
+      "title": "Indemnification",
+      "paragraphs": [
+        "You agree to indemnify and hold harmless WANDERLIT from third-party claims, damages, liabilities, and reasonable legal costs arising from your breach of these Terms, your published manuscripts or submitted materials, or your violation of any law or third-party right."
+      ]
+    },
+    {
+      "number": 26,
+      "id": "dispute-resolution-and-governing-law",
+      "title": "Dispute Resolution and Governing Law",
+      "paragraphs": [
+        "These Terms & Conditions are governed by and construed in accordance with the laws of India, without regard to conflict-of-law principles. Before initiating formal proceedings, the parties will attempt in good faith to resolve disputes amicably via support@wanderlit.app.",
+        "Subject to applicable consumer protection laws, disputes shall be subject to the exclusive jurisdiction of the courts in [TO BE CONFIRMED BY LEGAL: City/State, India]."
+      ]
+    },
+    {
+      "number": 27,
+      "id": "changes-to-terms-and-conditions",
+      "title": "Changes to Terms and Conditions",
+      "paragraphs": [
+        "We may update these Terms & Conditions as WANDERLIT evolves or legal requirements change. Each published revision carries an updated version number and effective date. When material changes require renewed acceptance, existing users will be notified and asked to review the updated Terms."
+      ]
+    },
+    {
+      "number": 28,
+      "id": "contact-information",
+      "title": "Contact Information",
+      "paragraphs": [
+        "For questions regarding these Terms & Conditions, copyright complaints, or publishing agreements, contact us using the details below. Please also review our Privacy Policy for details on how personal data is handled."
+      ],
+      "bullets": [
+        "General & Reader Support: support@wanderlit.app",
+        "Legal & Copyright Notices: legal@wanderlit.app",
+        "Privacy & Data Requests: privacy@wanderlit.app"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "policyType": "PRIVACY_POLICY",
+  "version": "1.0.0",
+  "title": "Privacy Policy",
+  "subtitle": "Your stories are personal. Your privacy matters to us.",
+  "effectiveDate": "2026-12-13",
+  "lastUpdatedDate": "2026-12-13",
+  "sections": [
+    {
+      "number": 1,
+      "id": "introduction",
+      "title": "Introduction",
+      "paragraphs": [
+        "WANDERLIT respects the privacy of every reader, author, and visitor who enters our platform. This Privacy Policy explains what personal information we collect, why we collect it, how it is processed and stored, when it is shared with trusted service providers, and how you can exercise your privacy rights under Indian law.",
+        "Acknowledging this Privacy Policy during sign-up confirms that you have been informed about how WANDERLIT handles your personal data. Where optional processing (such as promotional marketing communications) requires separate consent, we ask for it independently rather than treating Privacy Policy acknowledgement as blanket consent."
+      ],
+      "importantClause": "WANDERLIT never sells your personal information to third parties."
+    },
+    {
+      "number": 2,
+      "id": "scope-of-this-privacy-policy",
+      "title": "Scope of This Privacy Policy",
+      "paragraphs": [
+        "This Privacy Policy applies to personal data collected through the WANDERLIT web application, authentication flows (Email/Password, Google, Microsoft, and Apple), online reading tools, author publishing dashboards, and customer support interactions."
+      ]
+    },
+    {
+      "number": 3,
+      "id": "information-we-collect",
+      "title": "Information We Collect",
+      "paragraphs": [
+        "Depending on how you use WANDERLIT, we collect only the categories of personal information reasonably necessary to operate your account, deliver reading and publishing services, prevent abuse, and fulfil legal obligations:"
+      ],
+      "bullets": [
+        "Account identity and contact details (full name, email address, profile picture where provided, role assignments, and account status).",
+        "Authentication security records (hashed passwords for email accounts, linked social provider subject identifiers, verification/reset token hashes, and policy acceptance audit logs).",
+        "Reading activity and private library data (reading progress, bookmarks, highlights, and sticky notes).",
+        "Author and publishing data (manuscript files, book metadata, pricing settings, and confidential bank/tax payout information when publishing).",
+        "Order and transaction records (purchased titles, billing status, and shipping address for physical book orders).",
+        "Technical and security logs (IP address, user-agent string, rate-limiting timestamps, and session cookies)."
+      ]
+    },
+    {
+      "number": 4,
+      "id": "account-registration-information",
+      "title": "Account Registration Information",
+      "paragraphs": [
+        "When you register with an email address and password, we collect your full name, email address, and password. Your password is hashed using BCrypt before storage; WANDERLIT never stores plain-text passwords.",
+        "We also record the exact version and timestamp of the Terms & Conditions you agreed to and the Privacy Policy you acknowledged during registration."
+      ]
+    },
+    {
+      "number": 5,
+      "id": "google-microsoft-and-apple-authentication",
+      "title": "Google, Microsoft and Apple Authentication",
+      "paragraphs": [
+        "If you sign in or register using Google, Microsoft, or Apple (OAuth 2.0 / OpenID Connect), WANDERLIT receives a verified identity token from your chosen provider containing your stable provider subject identifier (sub), verified email address, and—when shared by the provider—your name and profile picture.",
+        "For Sign in with Apple, Apple may only transmit your name during your very first login and may supply a private relay address (such as an @privaterelay.appleid.com address). WANDERLIT stores your stable Apple subject identifier and available profile fields securely and never stores your Google, Microsoft, or Apple password or raw OAuth access tokens."
+      ],
+      "importantClause": "External social accounts are linked using the provider's verified subject identifier (sub) and never blindly merged on email alone without authenticated verification."
+    },
+    {
+      "number": 6,
+      "id": "reader-information-and-reading-activity",
+      "title": "Reader Information and Reading Activity",
+      "paragraphs": [
+        "When you explore free previews or read books online, WANDERLIT tracks your current page position, chapter progress, and personal library shelf so you can resume smoothly across sessions.",
+        "Your reading history and reading progress remain private by default and are not displayed publicly to other readers or authors on a per-user basis."
+      ],
+      "importantClause": "Reading history remains private by default."
+    },
+    {
+      "number": 7,
+      "id": "bookmarks-highlights-and-sticky-notes",
+      "title": "Bookmarks, Highlights and Sticky Notes",
+      "paragraphs": [
+        "WANDERLIT lets you save bookmarks, highlight passages, and write sticky notes inside the interactive reader. These annotations belong to your private reading sanctuary.",
+        "All sticky notes, bookmarks, and text highlights remain private by default and are visible only to you unless you explicitly choose to share or export an excerpt in a future feature."
+      ],
+      "importantClause": "Sticky notes and highlights remain private by default."
+    },
+    {
+      "number": 8,
+      "id": "author-and-publisher-information",
+      "title": "Author and Publisher Information",
+      "paragraphs": [
+        "When you request Author privileges or publish works on WANDERLIT, we collect your pen name, literary bio, submitted manuscripts, cover artwork, pricing configuration, and—when required for royalty payouts—bank account and tax details.",
+        "Unpublished manuscripts and drafts awaiting review are never publicly accessible and are restricted strictly to you and authorized WANDERLIT editorial reviewers. Author bank and payout information remains strictly confidential and is used solely for royalty settlement and tax compliance."
+      ],
+      "importantClause": "Unpublished manuscripts are never publicly accessible, and author bank and payment information remains strictly confidential."
+    },
+    {
+      "number": 9,
+      "id": "payment-and-transaction-information",
+      "title": "Payment and Transaction Information",
+      "paragraphs": [
+        "Paid book purchases and physical print orders are processed through external payment gateway partners. WANDERLIT does not store full credit/debit card numbers, CVV codes, or UPI PINs on its own servers.",
+        "We retain order references, transaction status, purchased item records, tax invoice metadata, and shipping addresses (where physical delivery is ordered) solely to fulfil your order, maintain your purchased library access, and meet accounting and tax laws."
+      ]
+    },
+    {
+      "number": 10,
+      "id": "how-we-use-personal-information",
+      "title": "How We Use Personal Information",
+      "paragraphs": [
+        "We process personal information only for specific, legitimate purposes:"
+      ],
+      "bullets": [
+        "Authenticating sessions, enforcing role-based access control, and protecting accounts against unauthorized access or brute-force attempts.",
+        "Delivering online reading, 10-page previews, PDF downloads, and physical copy fulfilment.",
+        "Managing manuscript submissions, review workflows, and author royalty calculations.",
+        "Sending essential transactional notices (email verification, password resets, purchase confirmations, and policy updates).",
+        "Maintaining legal audit logs of Terms & Conditions agreement and Privacy Policy acknowledgement."
+      ]
+    },
+    {
+      "number": 11,
+      "id": "cookies-and-tracking-technologies",
+      "title": "Cookies and Tracking Technologies",
+      "paragraphs": [
+        "WANDERLIT relies on essential first-party cookies required for secure authentication rather than intrusive third-party advertising trackers:"
+      ],
+      "bullets": [
+        "WANDERLIT_SESSION: An HttpOnly session cookie (configured with Secure=true in HTTPS production and SameSite protection) that keeps you signed in without exposing credentials to browser JavaScript.",
+        "XSRF-TOKEN: A security cookie used alongside the X-XSRF-TOKEN request header to protect state-changing requests against Cross-Site Request Forgery (CSRF) attacks.",
+        "Optional Analytics or Marketing Preferences: Non-essential cookies or promotional trackers, if introduced in the future, will only operate with your explicit opt-in consent and clear preference controls."
+      ]
+    },
+    {
+      "number": 12,
+      "id": "third-party-services-and-information-sharing",
+      "title": "Third-Party Services and Information Sharing",
+      "paragraphs": [
+        "WANDERLIT never sells personal information. We share personal information only in limited, necessary circumstances:"
+      ],
+      "bullets": [
+        "Identity Providers (Google, Microsoft, Apple): Only to complete OIDC authentication flows you initiate.",
+        "Payment Processors & Print/Shipping Partners: Only the payment or shipping details needed to process your transaction or deliver a physical book.",
+        "Cloud Hosting & Email Delivery Providers: Infrastructure processors bound by confidentiality and data protection obligations.",
+        "Legal Compliance: When required by a valid court order, statutory authority, or lawful request under applicable Indian law."
+      ]
+    },
+    {
+      "number": 13,
+      "id": "data-storage-and-security",
+      "title": "Data Storage and Security",
+      "paragraphs": [
+        "WANDERLIT implements technical safeguards appropriate to our platform architecture, including BCrypt password hashing, SHA-256 hashing of verification and password-reset tokens, HttpOnly session cookies, CSRF protection, server-side role authorization, rate limiting on sensitive authentication endpoints, and HTTPS/TLS transport encryption in production.",
+        "While we continually strengthen our security practices, no internet service is completely immune from risk. We do not claim third-party security certifications unless formally audited and published."
+      ]
+    },
+    {
+      "number": 14,
+      "id": "data-retention",
+      "title": "Data Retention",
+      "paragraphs": [
+        "We retain personal information only for as long as necessary for the purposes described in this policy or as required by law:"
+      ],
+      "bullets": [
+        "Active Account & Private Library Data: Retained while your account remains active.",
+        "Verification & Password Reset Tokens: Single-use and short-lived (24 hours for email verification, 15 minutes for password reset).",
+        "Financial, Royalty & Tax Records: Retained for statutory accounting and tax periods under Indian law.",
+        "Policy Acceptance Audit Records: Retained separately for legal compliance and audit verification even after minor policy updates."
+      ]
+    },
+    {
+      "number": 15,
+      "id": "user-privacy-rights",
+      "title": "User Privacy Rights",
+      "paragraphs": [
+        "In accordance with applicable Indian data protection laws—including the Digital Personal Data Protection Act, 2023 (DPDP Act) where applicable—and recognized privacy principles, you have the right to:"
+      ],
+      "bullets": [
+        "Access a summary of personal data WANDERLIT holds about you and how it is processed.",
+        "Request correction, completion, or updating of inaccurate or incomplete personal information.",
+        "Request erasure / deletion of your account and personal data (subject to mandatory legal/tax retention obligations).",
+        "Withdraw consent for any optional processing (such as marketing emails) without affecting core service access.",
+        "Nominate another individual to exercise your rights in the event of death or incapacity where applicable under Indian law, and access our grievance redressal mechanism."
+      ]
+    },
+    {
+      "number": 16,
+      "id": "accessing-and-correcting-personal-information",
+      "title": "Accessing and Correcting Personal Information",
+      "paragraphs": [
+        "You can review your profile, connected OAuth providers, email verification status, and policy acceptance history directly inside your Account Sanctuary, or contact privacy@wanderlit.app for assistance correcting account records."
+      ]
+    },
+    {
+      "number": 17,
+      "id": "account-deletion-requests",
+      "title": "Account Deletion Requests",
+      "paragraphs": [
+        "You may request deletion of your WANDERLIT account by emailing privacy@wanderlit.app from your registered email address (or via upcoming self-service deletion controls in Account Sanctuary). Upon verification, we will deactivate and erase or anonymize personal profile data, reading history, and private notes, except where transaction, royalty, or legal audit records must be retained by law."
+      ]
+    },
+    {
+      "number": 18,
+      "id": "marketing-communications-and-notifications",
+      "title": "Marketing Communications and Notifications",
+      "paragraphs": [
+        "Essential service and security notifications (such as email verification, password reset links, purchase receipts, and major policy updates) are sent as part of operating your account. Promotional newsletters or new-release announcements are sent only where you have separately opted in, and every promotional message includes a clear opt-out option."
+      ]
+    },
+    {
+      "number": 19,
+      "id": "childrens-privacy",
+      "title": "Children's Privacy",
+      "paragraphs": [
+        "WANDERLIT does not knowingly allow individuals under 18 years of age to create independent accounts or process personal data without verifiable parental or legal guardian consent as required under Indian law. If you believe a minor has registered without appropriate consent, contact privacy@wanderlit.app so we can take prompt action."
+      ]
+    },
+    {
+      "number": 20,
+      "id": "international-data-transfers",
+      "title": "International Data Transfers",
+      "paragraphs": [
+        "Our core database and application servers operate in configured cloud regions. Where third-party authentication providers (Google, Microsoft, Apple) or infrastructure partners process data outside India, transfers occur subject to applicable legal safeguards and Indian government restrictions on restricted jurisdictions."
+      ]
+    },
+    {
+      "number": 21,
+      "id": "third-party-websites",
+      "title": "Third-Party Websites",
+      "paragraphs": [
+        "WANDERLIT may contain links to third-party social platforms or external payment and authentication pages. We are not responsible for the privacy practices of external websites outside our control."
+      ]
+    },
+    {
+      "number": 22,
+      "id": "privacy-policy-updates",
+      "title": "Privacy Policy Updates",
+      "paragraphs": [
+        "When we update this Privacy Policy, we publish a new version with an updated effective date and last-updated date. Previous versions and user acknowledgement records remain preserved in our policy archive."
+      ]
+    },
+    {
+      "number": 23,
+      "id": "grievance-redressal-and-contact-information",
+      "title": "Grievance Redressal and Contact Information",
+      "paragraphs": [
+        "If you have any questions, privacy requests, or grievances regarding how your personal data is processed on WANDERLIT, please contact our Privacy & Grievance Officer. We aim to acknowledge and resolve grievances within timelines prescribed under applicable Indian law."
+      ],
+      "bullets": [
+        "Grievance Officer: [TO BE APPOINTED BY LEGAL: Full Name & Designation]",
+        "Grievance & Privacy Email: privacy@wanderlit.app",
+        "Registered Address: [TO BE COMPLETED BY LEGAL: Official Indian Office Address]",
+        "General Support: support@wanderlit.app"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+ALTER TABLE reader_shorts
+    ADD COLUMN IF NOT EXISTS audio_url VARCHAR(500);
+
+ALTER TABLE reader_shorts
+    ADD COLUMN IF NOT EXISTS views_count BIGINT NOT NULL DEFAULT 0;
